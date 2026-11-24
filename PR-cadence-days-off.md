@@ -4,7 +4,7 @@ Add a bullet with `YYYY-MM-DD` dates or `START..END` ranges, separated by commas
 
 ## Holidays
 
-- 2026-11-26..2026-11-27 Thanksgiving
+- 2026-11-25..2026-11-27 Thanksgiving
 
 ## PTO
 
