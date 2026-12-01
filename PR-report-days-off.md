@@ -24,5 +24,7 @@ From the [Rice holiday calendar](https://knowledgecafe.rice.edu/holiday-calendar
 
 The first workday that counts for someone who joined in the last three months, written as `- yourlogin 2026-10-21`.
 
+- KarinaMendez2 2026-10-19
+
 ## PTO
 
